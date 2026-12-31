@@ -1,0 +1,1 @@
+CREATE TABLE campaigns (week INTEGER, channel TEXT, impressions INTEGER, clicks INTEGER, conversions INTEGER, spend INTEGER, revenue INTEGER, PRIMARY KEY(week,channel), CHECK(impressions>=clicks AND clicks>=conversions AND conversions>=0), CHECK(spend>0 AND revenue>=0));

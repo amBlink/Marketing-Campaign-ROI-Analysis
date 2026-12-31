@@ -1,0 +1,1 @@
+SELECT channel, SUM(spend) AS spend, SUM(revenue) AS revenue, SUM(conversions) AS conversions, ROUND(1.0*SUM(revenue)/SUM(spend),2) AS roas, ROUND(1.0*(SUM(revenue)-SUM(spend))/SUM(spend),2) AS return_proxy FROM campaigns GROUP BY channel ORDER BY roas DESC;
